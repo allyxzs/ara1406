@@ -1,0 +1,58 @@
+{
+  "sessions": [
+    {
+      "date": "2026-12-02",
+      "target": "Orion Nebula (M42)",
+      "seeing": 4,
+      "transparency": 5,
+      "durationMin": 95,
+      "magnification": 90,
+      "notes": "Trapezium split cleanly; sketch of the wings."
+    },
+    {
+      "date": "2026-12-05",
+      "target": "Jupiter",
+      "seeing": 3,
+      "transparency": 4,
+      "durationMin": 60,
+      "magnification": 180,
+      "notes": "Two belts, Io shadow transit near the limb."
+    },
+    {
+      "date": "2026-12-07",
+      "target": "Orion Nebula (M42)",
+      "seeing": 5,
+      "transparency": 5,
+      "durationMin": 120,
+      "magnification": 120,
+      "notes": "Best night of the season; green tint visible."
+    },
+    {
+      "date": "2026-12-09",
+      "target": "47 Tucanae",
+      "seeing": 4,
+      "transparency": 4,
+      "durationMin": 70,
+      "magnification": 110,
+      "notes": "Core resolved to the center."
+    },
+    {
+      "date": "2026-12-12",
+      "target": "Saturn",
+      "seeing": 2,
+      "transparency": 3,
+      "durationMin": 40,
+      "magnification": 160,
+      "notes": "Boiling image; Cassini division glimpsed twice."
+    },
+    {
+      "date": "2026-12-15",
+      "target": "Eta Carinae Nebula",
+      "seeing": 4,
+      "transparency": 5,
+      "durationMin": 105,
+      "magnification": 60,
+      "notes": "Keyhole dark lane obvious; wide sketch."
+    }
+  ]
+}
